@@ -74,8 +74,8 @@ Whether you want to earn money by picking up passengers across authentic Mandala
 ---
 📄 License
 
-This project is licensed under the MIT License — see the LICENSE file for details.
-Developed with ❤️ in Mandalay, Myanmar • Beta Feedback & Bug Reports are welcome via GitHub Issues!
+This project is licensed under the MIT License — see the [LICENSE](LICENSE) file for details.
+
 
 <div align="center">
   <sub>Developed with ❤️ in Mandalay, Myanmar • Beta Feedback & Bug Reports are welcome via GitHub Issues!</sub>
