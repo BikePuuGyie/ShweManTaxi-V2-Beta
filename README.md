@@ -12,7 +12,7 @@
 • ![Version](https://img.shields.io/badge/Version-V2.0%20Beta-orange?style=for-the-badge)
 • ![Location](https://img.shields.io/badge/Map-Mandalay%2C%20Myanmar-red?style=for-the-badge)
 
-[📥 **Download ShweManTaxi_V2.0_Beta.apk (156.6 MB)**](/BikePuuGyie/ShweManTaxi-V2-Beta/releases)
+[📥 **Download ShweManTaxi_V2.0_Beta.apk (156.6 MB)**](../../releases)
 
 </div>
 
@@ -58,7 +58,7 @@ Whether you want to earn money by picking up passengers across authentic Mandala
 
 ## 📲 Installation (Android APK)
 
-1. Go to the [**Releases**](/BikePuuGyie/ShweManTaxi-V2-Beta/releases) section of this repository.
+1. Go to the [**Releases**](../../releases) section of this repository.
 2. Download **`ShweManTaxi_V2.0_Beta.apk`** (`156.6 MB`).
 3. Open the downloaded file on your Android device (enable **"Install from Unknown Sources"** if prompted).
 4. Launch the game in landscape mode and enjoy exploring Mandalay!
